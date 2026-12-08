@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T00:56:13+00:00",
+  "generatedAt": "2026-12-08T06:20:48+00:00",
   "windowDays": 240,
-  "count": 100,
+  "count": 99,
   "source": "TDX + travel.taipei",
   "sources": [
     "TDX Tourism Activity",
@@ -12,7 +12,7 @@
   "sourcesFreshness": {
     "tdx": "2026-11-19T15:50:20+00:00",
     "travel.taipei": "2026-12-03T20:03:50+00:00",
-    "travel.taipei.event": "2026-12-06T00:45:18+00:00"
+    "travel.taipei.event": "2026-12-08T06:20:48+00:00"
   },
   "activities": [
     {
@@ -434,21 +434,6 @@
       "phone": "(02)29603456",
       "category": "2",
       "detailUrl": null
-    },
-    {
-      "id": "tdx-Event_A15010000H_081879",
-      "source": "tdx",
-      "name": "2026 Light One Bike活動",
-      "city": "屏東縣",
-      "startDate": "2026-08-01",
-      "endDate": "2026-12-07",
-      "lat": 22.4567,
-      "lng": 120.4788,
-      "description": "鵬灣騎行，臺灣騎時很美麗！透過專業領騎人員的深度導覽，沿途飽覽豐富的濕地生態，並結合周邊景點、走訪運動友善特約店家，親身感受大鵬灣從晝落到夜幕的萬種風情。",
-      "organizer": "交通部觀光署",
-      "phone": "(08)8338100",
-      "category": "1",
-      "detailUrl": "https://www.taiwantriathlon.com/pages/2026-dapeng-bay-cycling-series?fbclid=IwdGRjcASMlRRjbGNrBIyUz2V4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHnqwLKycGKNCylM9-k8yI7-WM6SU-0-fcoJHj6JfNiTG2-S7cpEbHBjGH1zH_aem_WN_YS2mvoJwk3usZUIjGkg"
     },
     {
       "id": "tdx-Event_371020000A_004232",
