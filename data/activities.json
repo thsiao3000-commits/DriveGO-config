@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T14:32:45+00:00",
+  "generatedAt": "2026-12-16T08:52:51+00:00",
   "windowDays": 240,
-  "count": 83,
+  "count": 81,
   "source": "TDX + travel.taipei",
   "sources": [
     "TDX Tourism Activity",
@@ -164,21 +164,6 @@
       "phone": "(089)841520",
       "category": "1",
       "detailUrl": "https://www.eastcoast-nsa.gov.tw/zh-tw/event/activity/5794/"
-    },
-    {
-      "id": "tdx-Event_A15010100H_005791",
-      "source": "tdx",
-      "name": "2026花現東海岸小旅行",
-      "city": "花蓮縣",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-15",
-      "lat": 23.90462,
-      "lng": 121.60245,
-      "description": "2026花現東海岸小旅行-發現東海岸台11線上第1個小村落-鹽寮",
-      "organizer": null,
-      "phone": "(089)841520",
-      "category": "2",
-      "detailUrl": null
     },
     {
       "id": "tdx-Event_387000000A_010058",
@@ -554,21 +539,6 @@
       "phone": null,
       "category": null,
       "detailUrl": "https://www.travel.taipei/zh-tw/activity/details/67991"
-    },
-    {
-      "id": "tdx-Event_371020000A_004236",
-      "source": "tdx",
-      "name": "2026金門老兵召集令",
-      "city": "金門縣",
-      "startDate": "2026-09-30",
-      "endDate": "2026-12-15",
-      "lat": 24.44052,
-      "lng": 118.41644,
-      "description": "2026金門老兵召集令「榮耀歸隊，番號集結」活動公告",
-      "organizer": null,
-      "phone": "(08)2318823",
-      "category": "2",
-      "detailUrl": null
     },
     {
       "id": "tdx-Event_397000000A_008016",
