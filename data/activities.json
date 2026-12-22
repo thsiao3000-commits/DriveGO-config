@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T22:06:53+00:00",
+  "generatedAt": "2026-12-22T01:11:00+00:00",
   "windowDays": 240,
   "count": 80,
   "source": "TDX + travel.taipei",
@@ -12,7 +12,7 @@
   "sourcesFreshness": {
     "tdx": "2026-11-19T15:50:20+00:00",
     "travel.taipei": "2026-12-19T21:52:40+00:00",
-    "travel.taipei.event": "2026-12-18T22:38:01+00:00"
+    "travel.taipei.event": "2026-12-22T01:11:00+00:00"
   },
   "activities": [
     {
