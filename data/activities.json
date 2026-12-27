@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T22:37:17+00:00",
+  "generatedAt": "2026-12-27T22:45:39+00:00",
   "windowDays": 240,
-  "count": 99,
+  "count": 94,
   "source": "TDX + travel.taipei",
   "sources": [
     "TDX Tourism Activity",
@@ -376,21 +376,6 @@
       "detailUrl": null
     },
     {
-      "id": "tdx-Event_382000000A_003888",
-      "source": "tdx",
-      "name": "2026臺灣國際陶藝雙年展",
-      "city": "新北市",
-      "startDate": "2026-07-30",
-      "endDate": "2026-12-27",
-      "lat": 24.94925,
-      "lng": 121.35203,
-      "description": "由日本策展人大長智廣策劃，本展覽以「人與大地相會時」為主題，從當代陶藝出發，思考自然、生命、信仰、城市與文明如何在時間的流轉中彼此交會，開啟對人類存在與環境關係的重新觀看。透過「大地」、「循環」、「靈域」、「人工」4個子題，描繪人類如何在土地上生活、創造、信仰與延續文明，並藉由陶藝作為媒介，展開人與環境之間深層而持續的對話。",
-      "organizer": null,
-      "phone": "(02)29603456",
-      "category": "2",
-      "detailUrl": null
-    },
-    {
       "id": "tdx-Event_371020000A_004232",
       "source": "tdx",
       "name": "尋找風獅爺APP",
@@ -661,21 +646,6 @@
       "detailUrl": null
     },
     {
-      "id": "tdx-Event_382000000A_004083",
-      "source": "tdx",
-      "name": "2026新北城市展",
-      "city": "新北市",
-      "startDate": "2026-10-29",
-      "endDate": "2026-12-27",
-      "lat": 25.04623,
-      "lng": 121.47224,
-      "description": "2026 新北城市展以「New Taipei Band：共奏未來」為主題，從新北多元的城市樣貌與日常生活出發，透過數位科技展演、城市願景、親子數位藝術、運動互動體驗、產業文化與在地美食等豐富內容，邀請市民從不同角度探索新北，感受城市發展與生活之間的連結。",
-      "organizer": null,
-      "phone": "(02)29603456",
-      "category": "2",
-      "detailUrl": null
-    },
-    {
       "id": "tt-68316",
       "source": "travel.taipei",
       "name": "坂本龍一︱觀音．聽時",
@@ -809,36 +779,6 @@
       "phone": null,
       "category": null,
       "detailUrl": "https://www.travel.taipei/zh-tw/activity/details/68485"
-    },
-    {
-      "id": "tdx-Event_382000000A_004068",
-      "source": "tdx",
-      "name": "2026新北歡樂耶誕城",
-      "city": "新北市",
-      "startDate": "2026-11-12",
-      "endDate": "2026-12-27",
-      "lat": 25.012315,
-      "lng": 121.465632,
-      "description": "2026新北歡樂耶誕城於11/13(五)盛大開城囉！萌幻「卡娜赫拉的小動物」，P助、粉紅兔兔，以及殭屍貓等人氣角色，一連45天化身最佳旅伴，邀請全台民眾搭乘奇幻熱氣球，展開一場充滿驚喜與想像的耶誕旅行，共度歡樂又夢幻的冬日「萌幻旅行」。",
-      "organizer": null,
-      "phone": "(02)29603456",
-      "category": "2",
-      "detailUrl": null
-    },
-    {
-      "id": "tdx-Event_A15010000H_081713",
-      "source": "tdx",
-      "name": "2026新北歡樂耶誕城",
-      "city": "新北市",
-      "startDate": "2026-11-13",
-      "endDate": "2026-12-27",
-      "lat": 25.01228,
-      "lng": 121.4655,
-      "description": "新北歡樂耶誕城自西元2011年開辦以來，迄今已邁入第15屆，從地區性活動到現在的國際亮點活動，將城市結合耶誕節歡樂氣氛，促進周邊商圈發展。",
-      "organizer": "交通部觀光署",
-      "phone": "(02)29603456",
-      "category": "1",
-      "detailUrl": "https://christmasland.ntpc.gov.tw/map.php"
     },
     {
       "id": "tdx-Event_397000000A_008188",
@@ -1064,21 +1004,6 @@
       "phone": "02-87705055",
       "category": null,
       "detailUrl": "https://www.travel.taipei/zh-tw/activity/details/68471"
-    },
-    {
-      "id": "tdx-Event_376540000A_006538",
-      "source": "tdx",
-      "name": "115年收冬戲",
-      "city": "臺東縣",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "lat": 23.04906,
-      "lng": 121.16281,
-      "description": null,
-      "organizer": null,
-      "phone": "(089)326141",
-      "category": "2",
-      "detailUrl": null
     },
     {
       "id": "tdx-Event_376430000A_006685",
